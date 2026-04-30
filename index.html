@@ -1,0 +1,80 @@
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KFC Promo</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body { font-family: 'Roboto', sans-serif; overflow-x: hidden; }
+    h1, h2, h3, h4 { font-family: 'Oswald', sans-serif; }
+
+    /* Logo pulse */
+    .logo-pulse {
+      animation: pulse 2.5s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.08); }
+      100% { transform: scale(1); }
+    }
+
+    /* Colonel hat float */
+    .hat-float {
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%,100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    /* Scroll reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 0.8s ease;
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Sticky order button */
+    .sticky-order {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 50;
+    }
+
+    /* Parallax hero */
+    .parallax {
+      background-attachment: fixed;
+      background-size: cover;
+      background-position: center;
+    }
+  </style>
+</head>
+<body class="bg-white text-gray-900">
+
+  <!-- Sticky Order Button -->
+  <a href="#order" class="sticky-order bg-[#E4002B] text-white px-5 py-3 rounded-full shadow-lg font-bold">
+    Order 🍗
+  </a>
+
+  <!-- Navbar -->
+  <nav class="bg-[#E4002B] text-white p-4 flex justify-between items-center shadow-lg">
+    <div class="flex items-center gap-3">
+      <svg class="hat-float" width="40" height="40" viewBox="0 0 100 100" fill="white">
+        <path d="M20 60 Q50 10 80 60 Z"/>
+        <rect x="25" y="55" width="50" height="10"/>
+      </svg>
+      <h1 class="text-3xl font-bold logo-pulse">KFC</h1>
+    </div>
+</html>
